@@ -1,6 +1,6 @@
 # Mark Ian D. Dela Cruz
 
-Full-Stack Software Developer at **[Rovoca Development Co.](https://rovocadevelopment.com/)**, building business platforms with **Laravel**, **React** and **TypeScript** that run on the web and on mobile.
+Full-Stack Software Developer at **[Rovoca Development Co.](https://rovocadevelopment.com/)** and **open source developer and contributor**, building business platforms with **Laravel**, **React** and **TypeScript** that run on the web and on mobile.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat&logo=googlechrome&logoColor=white)](https://markiandelacruz.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrkndlcrz/)
@@ -20,6 +20,12 @@ I am a full-stack developer focused on building reliable systems that teams depe
 - **Fleet and logistics:** driver booking with road routing, live trip maps, and a fuel ledger.
 - **Operations:** daily site reports, tool and materials tracking, purchase requests, leave management, a hiring pipeline, and a client portal.
 - **Company website:** design and development of [rovocadevelopment.com](https://rovocadevelopment.com/).
+
+## 🌍 Open Source
+
+**Contributor** · [OpenUltron](https://github.com/codeWithNitish01/OpenUltron)
+
+- **Linux support:** brought the desktop orb app to Linux ([#125](https://github.com/codeWithNitish01/OpenUltron/pull/125), merged December 2026).
 
 ## 🧰 Technical Skills
 
