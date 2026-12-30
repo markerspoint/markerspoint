@@ -27,6 +27,10 @@ I am a full-stack developer focused on building reliable systems that teams depe
 
 - **Linux support:** brought the desktop orb app to Linux ([#125](https://github.com/codeWithNitish01/OpenUltron/pull/125), merged December 2026).
 
+**Contributor** · [Blood Office](https://github.com/saboorsarem/Blood-Office)
+
+- **Intel Mac support:** brought the office suite to Intel Macs, with builds and tests that run on a real Intel Mac ([#26](https://github.com/saboorsarem/Blood-Office/pull/26), merged December 2026).
+
 ## 🧰 Technical Skills
 
 <p>
