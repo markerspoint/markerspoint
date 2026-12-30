@@ -1,6 +1,6 @@
 # Mark Ian D. Dela Cruz
 
-Full-Stack Software Developer at **[Rovoca Development Co.](https://rovocadevelopment.com/)** and **open source developer and contributor**, building business platforms with **Laravel**, **React** and **TypeScript** that run on the web and on mobile.
+Full-Stack Software Developer at **[Rovoca Development Co.](https://rovocadevelopment.com/)** and **open source developer and contributor**, building business platforms that run on the web and on mobile.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat&logo=googlechrome&logoColor=white)](https://markiandelacruz.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrkndlcrz/)
