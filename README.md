@@ -31,6 +31,10 @@ I am a full-stack developer focused on building reliable systems that teams depe
 
 - **Intel Mac support:** brought the office suite to Intel Macs, with builds and tests that run on a real Intel Mac ([#26](https://github.com/saboorsarem/Blood-Office/pull/26), merged December 2026).
 
+**Contributor** · [OpenClaw](https://github.com/openclaw/openclaw)
+
+- **Google Chat replies:** fixed how the AI assistant sends code, so code blocks inside bullet lists arrive whole ([#236391](https://github.com/openclaw/openclaw/pull/236391), merged December 2026).
+
 ## 🧰 Technical Skills
 
 <p>
