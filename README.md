@@ -34,6 +34,7 @@ I am a full-stack developer focused on building reliable systems that teams depe
 **Contributor** · [OpenClaw](https://github.com/openclaw/openclaw)
 
 - **Google Chat replies:** fixed how the AI assistant sends code, so code blocks inside bullet lists arrive whole ([#236391](https://github.com/openclaw/openclaw/pull/236391), merged December 2026).
+- **Telegram quotes:** fixed commands losing their code formatting inside quotes, so a quoted command stays code inside its quote, with no empty code block after it ([#237072](https://github.com/openclaw/openclaw/pull/237072), merged January 2027).
 
 **Contributor** · [Rusty Teams](https://github.com/danieldaeschle/rusty-teams)
 
