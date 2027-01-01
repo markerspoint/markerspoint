@@ -38,6 +38,7 @@ I am a full-stack developer focused on building reliable systems that teams depe
 **Contributor** · [Rusty Teams](https://github.com/danieldaeschle/rusty-teams)
 
 - **Bot card layouts:** fixed how this open-source, unofficial Microsoft Teams client lays out the cards that bots send, so columns keep their spacing, divider lines and empty space ([#2360](https://github.com/danieldaeschle/rusty-teams/pull/2360), merged January 2027).
+- **Bot card buttons:** fixed valid buttons that showed as not supported, so buttons without a `verb` send their data to the bot, and a button type the app doesn't know gives way to the card's own fallback ([#2362](https://github.com/danieldaeschle/rusty-teams/pull/2362), merged January 2027).
 
 ## 🧰 Technical Skills
 
