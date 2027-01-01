@@ -40,6 +40,15 @@ I am a full-stack developer focused on building reliable systems that teams depe
 - **Bot card layouts:** fixed how this open-source, unofficial Microsoft Teams client lays out the cards that bots send, so columns keep their spacing, divider lines and empty space ([#2360](https://github.com/danieldaeschle/rusty-teams/pull/2360), merged January 2027).
 - **Bot card buttons:** fixed valid buttons that showed as not supported, so buttons without a `verb` send their data to the bot, and a button type the app doesn't know gives way to the card's own fallback ([#2362](https://github.com/danieldaeschle/rusty-teams/pull/2362), merged January 2027).
 
+**Contributor** · [HyperFrames](https://github.com/heygen-com/hyperframes)
+
+- **Figma text:** fixed how HeyGen's open-source video editor imports text from Figma, so it keeps its line breaks, spacing and alignment ([#11277](https://github.com/heygen-com/hyperframes/pull/11277), merged January 2027).
+- **Figma borders:** fixed imported layers losing their borders, so color, width, position and dashed lines carry over ([#11325](https://github.com/heygen-com/hyperframes/pull/11325), merged January 2027).
+
+**Contributor** · [Laravel AI SDK](https://github.com/laravel/ai)
+
+- **Failed tool calls:** fixed failed tool calls showing as successful after a page refresh, so they stay marked as failed and keep their error message ([#1332](https://github.com/laravel/ai/pull/1332), merged January 2027).
+
 ## 🧰 Technical Skills
 
 <p>
