@@ -35,6 +35,10 @@ I am a full-stack developer focused on building reliable systems that teams depe
 
 - **Google Chat replies:** fixed how the AI assistant sends code, so code blocks inside bullet lists arrive whole ([#236391](https://github.com/openclaw/openclaw/pull/236391), merged December 2026).
 
+**Contributor** · [Rusty Teams](https://github.com/danieldaeschle/rusty-teams)
+
+- **Bot card layouts:** fixed how the Microsoft Teams app lays out the cards that bots send, so columns keep their spacing, divider lines and empty space ([#2360](https://github.com/danieldaeschle/rusty-teams/pull/2360), merged January 2027).
+
 ## 🧰 Technical Skills
 
 <p>
